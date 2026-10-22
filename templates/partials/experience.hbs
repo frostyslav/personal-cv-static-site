@@ -129,6 +129,13 @@
           {{#if description}}
           <p class="early-career-description">{{description}}</p>
           {{/if}}
+          {{#if projectLinks}}
+          <span class="early-career-links project-inline-links">
+            {{#each projectLinks}}
+            <a href="{{safeUrl url}}" target="_blank" rel="noopener noreferrer"><i class="{{linkIcon url}}"></i> {{label}}</a>
+            {{/each}}
+          </span>
+          {{/if}}
         </div>
       </div>
       {{/each}}
