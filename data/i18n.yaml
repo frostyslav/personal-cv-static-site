@@ -62,6 +62,12 @@ de:
   resultsImpact: Ergebnisse & Auswirkungen
   earlierCareer: Frühere Karriere
   issued: 'Ausgestellt:'
+  # English month abbreviations (used in shared data) -> German display
+  months:
+    Mar: Mär
+    May: Mai
+    Oct: Okt
+    Dec: Dez
   project: 'Projekt:'
   searchSkills: 'Fähigkeiten suchen...'
   showAllSkills: Alle Fähigkeiten anzeigen

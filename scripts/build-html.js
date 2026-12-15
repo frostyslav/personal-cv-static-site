@@ -192,7 +192,12 @@ Handlebars.registerHelper('dateRange', function (dateStr) {
       const mon = monthMap[monthYear[1]];
       const year = monthYear[2];
       if (mon) {
-        return { display: trimmed, datetime: `${year}-${mon}` };
+        // Localize English month abbreviations from shared data (e.g. certifications)
+        const localMonth = i18n.months?.[monthYear[1]] ?? monthYear[1];
+        return {
+          display: `${localMonth} ${year}`,
+          datetime: `${year}-${mon}`,
+        };
       }
     }
     // "YYYY" format
