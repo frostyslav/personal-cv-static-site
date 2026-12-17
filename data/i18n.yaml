@@ -18,6 +18,7 @@ en:
   resultsImpact: Results & Impact
   earlierCareer: Earlier Career
   issued: 'Issued:'
+  expired: Expired
   project: 'Project:'
   searchSkills: 'Search skills...'
   showAllSkills: Show all skills
@@ -62,6 +63,7 @@ de:
   resultsImpact: Ergebnisse & Auswirkungen
   earlierCareer: Frühere Karriere
   issued: 'Ausgestellt:'
+  expired: Abgelaufen
   # English month abbreviations (used in shared data) -> German display
   months:
     Mar: Mär

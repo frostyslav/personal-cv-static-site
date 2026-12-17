@@ -58,6 +58,16 @@
   font-weight: 500;
 }
 
+.certification-item.is-expired .certification-logo {
+  opacity: 0.55;
+  filter: grayscale(0.6);
+}
+.certification-item.is-expired .certification-title {
+  color: var(--text-secondary);
+}
+.certification-expired-print {
+  display: none;
+}
 .certification-link-icon {
   font-size: 0.85rem;
   color: var(--text-secondary);

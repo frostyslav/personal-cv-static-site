@@ -4,11 +4,12 @@
   <div class="cert-grid">
     {{#each certifications}}
     {{#each certs}}
-    <a href="{{safeUrl href}}" target="_blank" rel="noopener noreferrer" class="certification-item">
+    <a href="{{safeUrl href}}" target="_blank" rel="noopener noreferrer" class="certification-item{{#if expired}} is-expired{{/if}}">
       <img src="{{image}}" alt="" loading="lazy" class="certification-logo" />
       <div class="certification-content">
         <span class="certification-title">{{title}}</span>
-        <span class="certification-date">{{t "issued"}} {{dateRange issued}}</span>
+        <span class="certification-date">{{t "issued"}} {{dateRange issued}}{{#if expired}} · {{t "expired"}}{{/if}}</span>
+        {{#if expired}}<span class="certification-expired-print">({{t "expired"}})</span>{{/if}}
       </div>
       <span class="certification-link-icon" aria-hidden="true">↗</span>
     </a>

@@ -675,6 +675,12 @@
   .certification-date {
     display: none !important;
   }
+  .certification-expired-print {
+    display: inline !important;
+    font-size: 8pt !important;
+    font-style: italic !important;
+    color: #666 !important;
+  }
 
   .certification-link-icon {
     display: none !important;
