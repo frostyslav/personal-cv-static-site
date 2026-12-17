@@ -475,6 +475,7 @@
   .project-inline-links a {
     font-size: 8pt !important;
     color: #1a56db !important;
+    white-space: nowrap !important;
   }
 
   .project-inline-links a i {
